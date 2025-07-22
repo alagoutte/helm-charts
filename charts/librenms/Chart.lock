@@ -1,9 +1,9 @@
 dependencies:
 - name: redis
   repository: https://charts.bitnami.com/bitnami
-  version: 21.2.0
+  version: 21.2.12
 - name: mysql
   repository: https://charts.bitnami.com/bitnami
-  version: 13.0.1
-digest: sha256:79ad3d9d458c02e369a4cb1d3995b25acba214bacb372965ac9251f720521e7b
-generated: "2025-06-07T02:44:30.26067521Z"
+  version: 14.0.0
+digest: sha256:42d3766834f6de14bab4281fcbededa6a76b7991e557c2af315e966ac5a7e65a
+generated: "2025-07-22T22:47:07.98476202Z"
